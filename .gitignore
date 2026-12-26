@@ -1,0 +1,27 @@
+# The workspace can also contain the stock firmware, board images and local experiments.
+/artifacts/
+/backups/
+/source/
+/BREACH/releases/
+/BREACH/美术/
+/BREACH/图鉴*/
+/BREACH/README.md
+/BREACH/preview/voice_steps.py
+/BREACH/preview/voice_trial.py
+/BREACH/preview/trial27.*
+/BREACH/preview/floor_compare.*
+/BREACH/preview/*.png
+/BREACH/preview/*.gif
+/BREACH/preview/*.wav
+/BREACH/firmware/managed_components/
+/BREACH/mac/*.local*
+*.app/
+*.dSYM/
+*.log
+*.bin
+*.elf
+*.key
+*.pem
+.env*
+.DS_Store
+__pycache__/
