@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.breach.crossing</string>
+<key>CFBundleDisplayName</key><string>越界</string>
+<key>CFBundleName</key><string>越界</string>
+<key>CFBundleVersion</key><string>27</string>
+<key>CFBundleShortVersionString</key><string>0.27</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleExecutable</key><string>Breach</string>
+<key>LSUIElement</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDesktopFolderUsageDescription</key><string>让「隙」根据桌面图标的位置和类型收集像素摆件，并从选中的图标取色。不会打开、移动或删除原文件。</string>
+<key>NSLocationUsageDescription</key><string>让隙的窗外跟随你所在城市的天气。仅将约 0.1 度的区域坐标发给 Open-Meteo。</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>按城市更新小屋天气，仅向 Open-Meteo 发送取整到 0.1 度的坐标。可在小屋生活中关闭。</string>
+</dict></plist>
